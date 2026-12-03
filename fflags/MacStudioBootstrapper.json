@@ -343,8 +343,8 @@
     "InfluxInstallHundredthsPercentage": "1",
     "ShowInstallSuccessPrompt": "False",
     "FFlagNotificationPersonAddIcons": "True",
-    "FStringFlagRepoGitHashFastString": "e8d7b880ac9ddbf709a3265199b55eb6d7cc594d",
-    "DFStringFlagRepoGitHashDynamicString": "e8d7b880ac9ddbf709a3265199b55eb6d7cc594d",
-    "FStringFlipTimeStampFastString": "2026-12-02T04:02:24.192Z",
-    "DFStringFlipTimeStampDynamicString": "2026-12-02T04:02:24.192Z"
+    "FStringFlagRepoGitHashFastString": "d886b587d65caf58a9aecab27a10c12949ad1ab0",
+    "DFStringFlagRepoGitHashDynamicString": "d886b587d65caf58a9aecab27a10c12949ad1ab0",
+    "FStringFlipTimeStampFastString": "2026-12-03T18:11:32.369Z",
+    "DFStringFlipTimeStampDynamicString": "2026-12-03T18:11:32.369Z"
 }
