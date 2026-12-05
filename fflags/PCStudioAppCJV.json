@@ -24554,7 +24554,7 @@
     "FFlagRenderSelectSupportedMSAASampleCounts": "True",
     "FFlagRenderTexturePackFidelityFromDeviceCaps": "True",
     "FFlagTiltLoadingScreenDismissOnLoaded": "True",
-    "FFlagIASKeepEndedTouchForFrame": "True",
+    "FFlagIASKeepEndedTouchForFrame": "False",
     "FFlagCustomDspHandleChannelLayoutChanges": "True",
     "FFlagFmodFixWavParsing": "True",
     "FFlagEditableImageSeedHolderFromCanvas": "True",
@@ -28642,8 +28642,8 @@
     "FStringStudioDevforumUrl": "https://forum.robloxdev.cn/c/platform-feedback/studio-bugs",
     "DFFlagPolicyServiceReportIsNotSubjectToChinaPolicies": "True",
     "FFlagIsLuobuBuild": "True",
-    "FStringFlagRepoGitHashFastString": "ed4c3751c5ed3ad5d5f6cd5d160fb33b9871b37d",
-    "DFStringFlagRepoGitHashDynamicString": "ed4c3751c5ed3ad5d5f6cd5d160fb33b9871b37d",
-    "FStringFlipTimeStampFastString": "2026-12-04T23:08:36.288Z",
-    "DFStringFlipTimeStampDynamicString": "2026-12-04T23:08:36.288Z"
+    "FStringFlagRepoGitHashFastString": "b282d6f4cb22c818790caab8e1ccf83e410b5493",
+    "DFStringFlagRepoGitHashDynamicString": "b282d6f4cb22c818790caab8e1ccf83e410b5493",
+    "FStringFlipTimeStampFastString": "2026-12-05T01:53:11.542Z",
+    "DFStringFlipTimeStampDynamicString": "2026-12-05T01:53:11.542Z"
 }
