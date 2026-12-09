@@ -355,8 +355,9 @@
     "FFlagMomentsTextOverlayColorPickerIcon": "True",
     "FFlagAmpV2WizardCodeInputAspectRatio": "True",
     "FFlagAppChatSkipSearchWhenChatDisabled": "True",
-    "FStringFlagRepoGitHashFastString": "fcc65578d2d87149cd7235736e51fe25c31daf76",
-    "DFStringFlagRepoGitHashDynamicString": "fcc65578d2d87149cd7235736e51fe25c31daf76",
-    "FStringFlipTimeStampFastString": "2026-12-08T04:02:26.608Z",
-    "DFStringFlipTimeStampDynamicString": "2026-12-08T04:02:26.608Z"
+    "FFlagMomentsCreationGalleryExitAnalytics": "True",
+    "FStringFlagRepoGitHashFastString": "5ac8e2cc7c866b50326aab39fffb0b76062c7cbb",
+    "DFStringFlagRepoGitHashDynamicString": "5ac8e2cc7c866b50326aab39fffb0b76062c7cbb",
+    "FStringFlipTimeStampFastString": "2026-12-09T01:58:15.142Z",
+    "DFStringFlipTimeStampDynamicString": "2026-12-09T01:58:15.142Z"
 }
