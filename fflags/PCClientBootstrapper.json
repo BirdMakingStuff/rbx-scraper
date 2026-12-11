@@ -332,6 +332,7 @@
     "FFlagSplitPaneBadgesSeeAllSupportRegion": "True",
     "FFlagSplitPaneDevStoreSeeAllSupportRegion": "True",
     "FFlagSplitPaneHostChromeYieldsInExpanded": "True",
+    "FFlagMomentsCreationGalleryExitAnalytics": "True",
     "FFlagWindowsBootstrapperAdditionalCdnDiagnostics2": "True",
     "FFlagBootstrapperEnableOptOutDUAR": "True",
     "FStringWindowsProgressiveDownloadExperimentBucketSettings": "v4-0-99",
@@ -355,9 +356,8 @@
     "FFlagMomentsTextOverlayColorPickerIcon": "True",
     "FFlagAmpV2WizardCodeInputAspectRatio": "True",
     "FFlagAppChatSkipSearchWhenChatDisabled": "True",
-    "FFlagMomentsCreationGalleryExitAnalytics": "True",
-    "FStringFlagRepoGitHashFastString": "e47ae7bb8e2e71bc5e73ca10c6d067d10cf3ca28",
-    "DFStringFlagRepoGitHashDynamicString": "e47ae7bb8e2e71bc5e73ca10c6d067d10cf3ca28",
-    "FStringFlipTimeStampFastString": "2026-12-10T04:02:23.101Z",
-    "DFStringFlipTimeStampDynamicString": "2026-12-10T04:02:23.101Z"
+    "FStringFlagRepoGitHashFastString": "f46dd171e826697d930b73140a84417e1e6b7f4e",
+    "DFStringFlagRepoGitHashDynamicString": "f46dd171e826697d930b73140a84417e1e6b7f4e",
+    "FStringFlipTimeStampFastString": "2026-12-11T03:59:39.850Z",
+    "DFStringFlipTimeStampDynamicString": "2026-12-11T03:59:39.850Z"
 }
