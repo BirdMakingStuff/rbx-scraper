@@ -350,8 +350,8 @@
     "FFlagWindowsStudioFirstLaunchArgument2": "True",
     "DFFlagVoiceChatEnableApiSecurityCheck_PlaceFilter": "False;16725311284",
     "FFlagNotificationPersonAddIcons": "True",
-    "FStringFlagRepoGitHashFastString": "eb298403b9b43dbdf4f93093ea661db40b81778b",
-    "DFStringFlagRepoGitHashDynamicString": "eb298403b9b43dbdf4f93093ea661db40b81778b",
-    "FStringFlipTimeStampFastString": "2026-12-18T04:32:55.881Z",
-    "DFStringFlipTimeStampDynamicString": "2026-12-18T04:32:55.881Z"
+    "FStringFlagRepoGitHashFastString": "22f98dae007658bfa99897c819b60c10ebdfad99",
+    "DFStringFlagRepoGitHashDynamicString": "22f98dae007658bfa99897c819b60c10ebdfad99",
+    "FStringFlipTimeStampFastString": "2026-12-18T20:33:08.184Z",
+    "DFStringFlipTimeStampDynamicString": "2026-12-18T20:33:08.184Z"
 }
