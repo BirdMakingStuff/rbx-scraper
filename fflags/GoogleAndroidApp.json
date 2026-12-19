@@ -27671,7 +27671,7 @@
     "FFlagTTIEmitPointsEvent": "True",
     "FIntTTIPointsEventSampleRate": "100",
     "FFlagLuaAppVideoAutoplayOneByTwoTileDoubleAnchor": "False",
-    "FFlagDeferInExperienceRbxmDownload": "False",
+    "FFlagDeferInExperienceRbxmDownload": "True",
     "FFlagEnableChannelsMigrationSecondPhase3_IXP": "1;Portal.Notifications.Push.AndroidChannels;Notifications.Push.AndroidChannels;904573506;flagbank",
     "FFlagBuildAnalyticsCreatorHubWindowFix": "True",
     "FFlagUserListViewCtaAnalytics": "True",
@@ -27924,9 +27924,8 @@
     "FFlagSnapScrollInputModeSwitchFix": "True",
     "FFlagExperienceInviteCardFollowInviter": "True",
     "FFlagLuaAppInterstitialAdPlusUpsell3": "True",
-    "FFlagDeferInExperienceRbxmDownload_Staged": "True;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-19T04:59:24",
-    "FStringFlagRepoGitHashFastString": "d68ec0a075c7e8a9941fde5b5d3204f75c9a34a2",
-    "DFStringFlagRepoGitHashDynamicString": "d68ec0a075c7e8a9941fde5b5d3204f75c9a34a2",
-    "FStringFlipTimeStampFastString": "2026-12-19T04:59:26.928Z",
-    "DFStringFlipTimeStampDynamicString": "2026-12-19T04:59:26.928Z"
+    "FStringFlagRepoGitHashFastString": "0822d7c9f598e6c1e0f7a019fdabbf6f1d3b9003",
+    "DFStringFlagRepoGitHashDynamicString": "0822d7c9f598e6c1e0f7a019fdabbf6f1d3b9003",
+    "FStringFlipTimeStampFastString": "2026-12-19T07:02:41.556Z",
+    "DFStringFlipTimeStampDynamicString": "2026-12-19T07:02:41.556Z"
 }
