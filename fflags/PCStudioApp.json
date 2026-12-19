@@ -24770,7 +24770,7 @@
     "FFlagAESDisableLegacyApiCallTelemetry": "True",
     "FStringAnimatedImagesBetaFeatureUrl": "https://devforum.roblox.com/t/studio-beta-animatedimage-bring-your-2d-animations-to-roblox/5012654",
     "FFlagEnableAdsRaycastResultObserverHandles": "True",
-    "FFlagEnableConnectivityV2ForAndroid": "True",
+    "FFlagEnableConnectivityV2ForAndroid": "False",
     "FFlagFileCacheDirSizeEntryByReference": "True",
     "FFlagGuiLayerCollectorReuseInputOverBuffer": "True",
     "FFlagGuiTextCopyFontFaceOncePerLayout": "True",
@@ -26011,7 +26011,6 @@
     "FFlagMomentsCommentsTitleLoadedCountFloor": "True",
     "FFlagEnableDeeplinkColdStartTaskResetAndroid": "True",
     "FFlagRCCInstanceTrackingCachedEndState": "True",
-    "FFlagEnableConnectivityV2ForAndroid_Staged": "False;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-18T23:56:44",
     "AllowVideoPreRoll": "True",
     "AxisAdornmentGrabSize": "12",
     "CaptureCountersIntervalInMinutes": "5",
@@ -29911,8 +29910,8 @@
     "FFlagStudioFixConstraintGizmoScaleActionLifetime": "True",
     "FFlagBuildChatKeepSentImagePreviews": "True",
     "FFlagStudioDeferStandalonePlugins": "True",
-    "FStringFlagRepoGitHashFastString": "7b1654204b19b30837e8d96678c2e80d1abb6974",
-    "DFStringFlagRepoGitHashDynamicString": "7b1654204b19b30837e8d96678c2e80d1abb6974",
-    "FStringFlipTimeStampFastString": "2026-12-19T00:18:58.476Z",
-    "DFStringFlipTimeStampDynamicString": "2026-12-19T00:18:58.476Z"
+    "FStringFlagRepoGitHashFastString": "d68ec0a075c7e8a9941fde5b5d3204f75c9a34a2",
+    "DFStringFlagRepoGitHashDynamicString": "d68ec0a075c7e8a9941fde5b5d3204f75c9a34a2",
+    "FStringFlipTimeStampFastString": "2026-12-19T04:59:26.928Z",
+    "DFStringFlipTimeStampDynamicString": "2026-12-19T04:59:26.928Z"
 }
