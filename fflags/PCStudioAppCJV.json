@@ -29120,6 +29120,8 @@
     "DFFlagHttpServiceIncreaseOpenCloudApiKeyHeaderLimit": "True",
     "FFlagStudioTeamCreateKeepBackupOnServerEnd": "True",
     "FFlagStudioPluginsErrorReportingSentryCrashAttributeTags": "True",
+    "FFlagCLI245944_Staged": "True;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-24T23:34:53",
+    "DFFlagPlacePublishWarnMissingTexturePacks_Staged": "True;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;2026-12-25T00:42:39",
     "FFlagRenderEnableGlobalInstancingD3D11": "True",
     "FFlagEnableAdsMouseUnlock": "True",
     "DFIntExperienceStateCaptureHighlightTransparencyPercent_PlaceFilter": "45;920587237",
@@ -29917,8 +29919,8 @@
     "FStringStudioDevforumUrl": "https://forum.robloxdev.cn/c/platform-feedback/studio-bugs",
     "DFFlagPolicyServiceReportIsNotSubjectToChinaPolicies": "True",
     "FFlagIsLuobuBuild": "True",
-    "FStringFlagRepoGitHashFastString": "eea28665f57a1d0677abcf7fe0cd9114b9a3b9c8",
-    "DFStringFlagRepoGitHashDynamicString": "eea28665f57a1d0677abcf7fe0cd9114b9a3b9c8",
-    "FStringFlipTimeStampFastString": "2026-12-23T23:31:38.367Z",
-    "DFStringFlipTimeStampDynamicString": "2026-12-23T23:31:38.367Z"
+    "FStringFlagRepoGitHashFastString": "40dd5442006135a5ffda13faf3ce55d8f22c6241",
+    "DFStringFlagRepoGitHashDynamicString": "40dd5442006135a5ffda13faf3ce55d8f22c6241",
+    "FStringFlipTimeStampFastString": "2026-12-25T00:42:40.929Z",
+    "DFStringFlipTimeStampDynamicString": "2026-12-25T00:42:40.929Z"
 }
