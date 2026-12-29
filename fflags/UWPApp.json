@@ -26011,6 +26011,13 @@
     "FFlagMomentsCommentsTitleLoadedCountFloor": "True",
     "FFlagEnableDeeplinkColdStartTaskResetAndroid": "True",
     "FFlagRCCInstanceTrackingCachedEndState": "True",
+    "FFlagCLI248258_Staged": "True;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-29T20:10:30",
+    "FFlagCLI243605_Staged": "True;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-29T20:11:02",
+    "FFlagLuauBoundedErrorStack_Staged": "True;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-29T20:12:06",
+    "DFFlagCLI247349": "True",
+    "DFFlagCLI246236": "True",
+    "FFlagCLI251220": "True",
+    "FFlagRbsConfigVmPointerEncoding": "True",
     "AllowVideoPreRoll": "True",
     "AxisAdornmentGrabSize": "12",
     "CaptureCountersIntervalInMinutes": "5",
@@ -26207,8 +26214,8 @@
     "FFlagInGameMenuAddChatLineReporting6_IXP": "1;Portal.EducationAndReform.ReportMenu.ChatLineReportingIntegrationV2-2-1762883952;EducationAndReform.ReportMenu.ChatLineReportingIntegrationV2-2;1769291416;flagbank",
     "FFlagUwpAlwaysLinkToSlashDownload": "False",
     "FIntUwpDeprecationDate": "1763672400",
-    "FStringFlagRepoGitHashFastString": "bab06babb02e4927e44c1c52b1a89b3be1c91f41",
-    "DFStringFlagRepoGitHashDynamicString": "bab06babb02e4927e44c1c52b1a89b3be1c91f41",
-    "FStringFlipTimeStampFastString": "2026-12-29T06:02:23.015Z",
-    "DFStringFlipTimeStampDynamicString": "2026-12-29T06:02:23.015Z"
+    "FStringFlagRepoGitHashFastString": "b0b81a9d3fd002a2e20e517e73b9831500228f44",
+    "DFStringFlagRepoGitHashDynamicString": "b0b81a9d3fd002a2e20e517e73b9831500228f44",
+    "FStringFlipTimeStampFastString": "2026-12-29T22:12:22.958Z",
+    "DFStringFlipTimeStampDynamicString": "2026-12-29T22:12:22.958Z"
 }
