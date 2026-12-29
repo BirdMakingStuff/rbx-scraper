@@ -26787,6 +26787,8 @@
     "FFlagPerformanceControlPhysicsComputePrimaryEnabled_IXP": "1;HarmonyExposure;HarmonyPhysicsComputePrimary;423353931;flagbank",
     "FIntPerformanceControlPhysicsClientDutyStepSize_IXP": "1;HarmonyExposure;HarmonyPhysicsComputePrimary;423353931;flagbank",
     "FFlagCLI245944": "True",
+    "DFFlagCLI247349": "True",
+    "DFFlagCLI246236": "True",
     "AllowVideoPreRoll": "True",
     "AxisAdornmentGrabSize": "12",
     "CaptureCountersIntervalInMinutes": "5",
@@ -27662,8 +27664,8 @@
     "FFlagBuildExperienceChainOfThought2": "True",
     "FFlagSduiPreloadImageClientHint": "True",
     "FFlagMetalPresentAfterMinimumDuration": "True",
-    "FStringFlagRepoGitHashFastString": "4691437e11540c3ce55d9e1039ce51f826fccd98",
-    "DFStringFlagRepoGitHashDynamicString": "4691437e11540c3ce55d9e1039ce51f826fccd98",
-    "FStringFlipTimeStampFastString": "2026-12-27T00:02:56.979Z",
-    "DFStringFlipTimeStampDynamicString": "2026-12-27T00:02:56.979Z"
+    "FStringFlagRepoGitHashFastString": "bab06babb02e4927e44c1c52b1a89b3be1c91f41",
+    "DFStringFlagRepoGitHashDynamicString": "bab06babb02e4927e44c1c52b1a89b3be1c91f41",
+    "FStringFlipTimeStampFastString": "2026-12-29T06:02:23.015Z",
+    "DFStringFlipTimeStampDynamicString": "2026-12-29T06:02:23.015Z"
 }
