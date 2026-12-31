@@ -26029,9 +26029,9 @@
     "FFlagCollectionThrowOnDestroyDuringMatch": "True",
     "FFlagFacsDriverHardening": "True",
     "FFlagCSGMeshValidateAllLodIndices": "True",
-    "FFlagImageHolderDefaultIsRGBA_Staged": "True;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;true;1096668767;2026-12-30T22:24:02",
-    "FFlagCLI248795_Staged": "True;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;true;563424032;2026-12-30T22:24:28",
     "DFFlagCLI243601": "True",
+    "FFlagCLI248795": "True",
+    "FFlagImageHolderDefaultIsRGBA": "True",
     "AllowVideoPreRoll": "True",
     "AxisAdornmentGrabSize": "12",
     "CaptureCountersIntervalInMinutes": "5",
@@ -27443,10 +27443,10 @@
     "FIntPerformanceControlComputePrimaryMaxTargetFps": "36",
     "FFlagPerformanceControlPhysicsComputePrimaryEnabled_IXP": "1;HarmonyExposure;HarmonyPhysicsComputePrimary;423353931;flagbank",
     "FIntPerformanceControlPhysicsClientDutyStepSize_IXP": "1;HarmonyExposure;HarmonyPhysicsComputePrimary;423353931;flagbank",
-    "FFlagSimCLI243586_Staged": "True;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-30T21:59:09",
     "FFlagCLI245944": "True",
-    "FStringFlagRepoGitHashFastString": "f86e332a9173b61bad047de47544f1acf659adce",
-    "DFStringFlagRepoGitHashDynamicString": "f86e332a9173b61bad047de47544f1acf659adce",
-    "FStringFlipTimeStampFastString": "2026-12-30T23:32:24.924Z",
-    "DFStringFlipTimeStampDynamicString": "2026-12-30T23:32:24.924Z"
+    "FFlagSimCLI243586": "True",
+    "FStringFlagRepoGitHashFastString": "a90b8b37ca48d499f006f4c5ec33f765faf8c851",
+    "DFStringFlagRepoGitHashDynamicString": "a90b8b37ca48d499f006f4c5ec33f765faf8c851",
+    "FStringFlipTimeStampFastString": "2026-12-31T01:47:29.000Z",
+    "DFStringFlipTimeStampDynamicString": "2026-12-31T01:47:29.000Z"
 }
