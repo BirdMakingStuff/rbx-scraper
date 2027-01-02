@@ -26032,6 +26032,9 @@
     "DFFlagCLI243601": "True",
     "FFlagCLI248795": "True",
     "FFlagImageHolderDefaultIsRGBA": "True",
+    "FFlagAnimationClipRigFinalize": "True",
+    "DFFlagAnimationRigValidateBinaryData_Staged": "True;SteadyState;10;15;Rollout;100;30;SteadyState;100;15;Promote;2027-01-02T01:47:19",
+    "FFlagNavigationNarrowCorridorSafety": "True",
     "FStringLuaErrorByPlatformCounter": "LuaErrorPlatformPlaystation",
     "DFIntHttpCacheAsyncWriterMaxPendingSize": "100000000",
     "DFIntHttpSendStatsEveryXSeconds": "300",
@@ -26425,8 +26428,8 @@
     "FFlagResponsiveUnitsDeprecateTenFoot_IXP": "1;Portal.ResponsiveUnitsUIScaleConsole-1797278177;ResponsiveUnitsUIScaleConsole;513131680;flagbank",
     "FFlagUIScaleDiscoveryEducation_IXP": "1;Portal.ResponsiveUnitsUIScaleConsole-1797278177;ResponsiveUnitsUIScaleConsole;513131680;flagbank",
     "FFlagUIScaleEngineOptions_IXP": "1;Portal.ResponsiveUnitsUIScaleConsole-1797278177;ResponsiveUnitsUIScaleConsole;513131680;flagbank",
-    "FStringFlagRepoGitHashFastString": "6a2095b489ea6a12143d6913ef82589a54213e85",
-    "DFStringFlagRepoGitHashDynamicString": "6a2095b489ea6a12143d6913ef82589a54213e85",
-    "FStringFlipTimeStampFastString": "2027-01-01T20:00:00.195Z",
-    "DFStringFlipTimeStampDynamicString": "2027-01-01T20:00:00.195Z"
+    "FStringFlagRepoGitHashFastString": "5f5cccf6ec62aae881275ebf759a35a3bd844608",
+    "DFStringFlagRepoGitHashDynamicString": "5f5cccf6ec62aae881275ebf759a35a3bd844608",
+    "FStringFlipTimeStampFastString": "2027-01-02T01:52:26.263Z",
+    "DFStringFlipTimeStampDynamicString": "2027-01-02T01:52:26.263Z"
 }
